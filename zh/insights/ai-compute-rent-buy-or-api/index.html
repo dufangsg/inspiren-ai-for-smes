@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 算力租赁：中小企业该用 API、租 GPU，还是自己买卡？ — Inspiren AI 中小企业版</title>
+  <meta name="description" content="2026 年 11 月 H100 租用中位价约每卡每小时 4 美元，90 天上涨 17%。中小企业什么时候该租 GPU、什么时候用 API 就够、买卡多久回本，以及新加坡企业算力计划（ECI）能补贴什么。">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="pqWuZ2zh_UABsdB2o5Z96PXREac3vcBxcYDbuLY6e_w">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap">
+</head>
+<body class="">
+<a class="skip" href="#main">跳至正文</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/zh/">Inspiren AI<small>为中小企业</small></a>
+  <nav class="main" aria-label="主导航">
+    <a href="/zh/">首页</a>
+    <a href="/zh/ai-compute/">AI 算力租赁</a>
+    <details class="menu"><summary>服务对象</summary><div class="panel"><a href="/zh/construction-facilities/">建筑与设施</a><a href="/zh/clinics/">全科诊所与医院</a><a href="/zh/professional-services/">专业服务</a><a href="/zh/retail-fnb-trading/">零售、餐饮与贸易</a><a href="/zh/setting-up-in-singapore/">在新加坡落户</a></div></details>
+    <a href="/zh/how-it-works/">服务流程</a>
+    <a href="/zh/insights/">洞察</a>
+    <a href="/zh/about/">关于我们</a>
+    <a class="btn" href="/zh/contact/">预约免费评估</a>
+  <a class="lang" href="/insights/ai-compute-rent-buy-or-api/" lang="en">English</a></nav>
+</div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">洞察</div>
+  <h1>AI 算力租赁：中小企业该用 API、租 GPU，还是自己买卡？</h1>
+  <p class="lead">H100 的租金一年里涨了将近六成，同一张卡在不同平台的价格能差六倍。对新加坡和亚洲的中小企业来说，算力不是越多越好，而是要算清楚：哪些事用 API 就够，哪些事值得租卡，什么时候才轮到买。</p>
+  <p class="small">2026 年 11 月 30 日 · 约 8 分钟阅读</p>
+</div></section>
+
+<section><div class="wrap article">
+
+<p>今年下半年，不少做 AI 应用的老板发现一件事：GPU 不但没有像大家预期的那样越来越便宜，反而在涨价。</p>
+<p>根据 Morph 对 45 家供应商的统计，截至 2026 年 11 月 25 日，一张 NVIDIA H100 的按需租用中位价是每卡每小时 4.00 美元，过去 90 天涨了 17%。Silicon Data 的租价指数显示，H100 租金一年内上涨了将近 60%。新一代的 B200 也一样：Runpod 在 2026 秋季报告里说，B200 的标价从 1 月到 8 月涨了 31%。</p>
+<div class="visual"><svg viewBox='0 0 760 250' role='img' aria-label='关键数字：2026 年 11 月 25 日 H100 按需租用中位价每卡每小时 4.00 美元；90 天上涨 17%；B200 标价 2026 年 1 至 8 月上涨 31%；一张 2 万美元的二手 H100 约需连续满载 7 个月才回本（未计电费与机房）'><text x='24' y='32' font-size='16' font-weight='600' fill='#14213D'>算力在涨价，买卡回本却没那么快</text><rect x='24' y='56' width='169' height='150' rx='10' fill='#FFFFFF' stroke='#5A6275' stroke-width='1.25'/><text x='108.5' y='118' text-anchor='middle' font-size='38' font-weight='700' fill='#14213D'>$4.00</text><text x='108.5' y='150' text-anchor='middle' font-size='12.5' fill='#14213D'>H100 每卡每小时</text><text x='108.5' y='168' text-anchor='middle' font-size='12.5' fill='#14213D'>按需租用中位价</text><rect x='205' y='56' width='169' height='150' rx='10' fill='#FFFFFF' stroke='#5A6275' stroke-width='1.25'/><text x='289.5' y='118' text-anchor='middle' font-size='38' font-weight='700' fill='#14213D'>+17%</text><text x='289.5' y='150' text-anchor='middle' font-size='12.5' fill='#14213D'>过去 90 天</text><text x='289.5' y='168' text-anchor='middle' font-size='12.5' fill='#14213D'>H100 租价涨幅</text><rect x='386' y='56' width='169' height='150' rx='10' fill='#E8F1E9' stroke='#3A7D44' stroke-width='2'/><text x='470.5' y='118' text-anchor='middle' font-size='38' font-weight='700' fill='#14213D'>+31%</text><text x='470.5' y='150' text-anchor='middle' font-size='12.5' fill='#14213D'>B200 标价涨幅</text><text x='470.5' y='168' text-anchor='middle' font-size='12.5' fill='#14213D'>2026 年 1 至 8 月</text><rect x='567' y='56' width='169' height='150' rx='10' fill='#E8F1E9' stroke='#3A7D44' stroke-width='2'/><text x='651.5' y='118' text-anchor='middle' font-size='28' font-weight='700' fill='#14213D'>约 7 个月</text><text x='651.5' y='150' text-anchor='middle' font-size='12.5' fill='#14213D'>二手 H100 连续满载</text><text x='651.5' y='168' text-anchor='middle' font-size='12.5' fill='#14213D'>才回本（未计电费）</text><text x='24' y='232' font-size='11' fill='#5A6275'>资料来源：Morph H100 价格汇总（45 家供应商，2026 年 11 月 25 日）；Runpod 2026 秋季算力报告（经 Spheron 引述）</text></svg></div>
+<p>这对中小企业意味着什么？不是“赶紧囤卡”，而是先想清楚：你的业务到底需不需要自己的算力，需要多少，用什么方式拿最划算。</p>
+
+<h2>先分清三种用法：API、租卡、买卡</h2>
+<p>很多人把“用 AI”和“要算力”混为一谈。其实中小企业用 AI 大致有三层：</p>
+<ul>
+  <li><strong>调用 API 或订阅现成工具。</strong>按用量或按人头付费，不碰 GPU。写文案、做客服、整理文件、读发票，九成以上的日常场景在这一层就能解决。</li>
+  <li><strong>租 GPU（算力租赁）。</strong>按小时或按月租整张卡，自己部署模型。适合数据不能出公司、需要用自己的数据微调模型、要大批量处理文档或图片视频的场景。</li>
+  <li><strong>自己买卡。</strong>一次性投入硬件，再加机房、电费和运维。只有在长期、高负荷、可预测的使用下才划算。</li>
+</ul>
+<p>判断标准很简单：<strong>如果 API 能把事情做好，就别急着租卡；如果租卡一年都跑不满，就别想着买卡。</strong></p>
+
+<h2>什么情况下，中小企业真的值得租 GPU</h2>
+<p>我们和客户聊下来，下面四类情况最常见：</p>
+<ul>
+  <li><strong>数据敏感，不能发给公共 API。</strong>比如诊所的病历、律所的案卷、贸易公司的客户报价。把开源模型部署在自己租的 GPU 上，数据留在指定机房里，更容易满足客户和合规要求。</li>
+  <li><strong>要用自己的数据训练或微调。</strong>例如用几年的工程报告训练一个懂本行业术语的模型。这类任务往往集中跑几天，按需租最合适。</li>
+  <li><strong>批量处理量大。</strong>一次要处理几十万页扫描件，或者批量生成商品图、短视频，按 token 计费的 API 可能比租卡贵得多。</li>
+  <li><strong>你本身在做 AI 产品。</strong>软件公司、SaaS 团队要给客户提供推理服务，算力就是成本线，需要稳定、可预测的供给。</li>
+</ul>
+<p>如果你的情况不在这四类里，很可能现阶段先用 API 就够了。</p>
+
+<h2>同一张卡，价格为什么差这么多</h2>
+<div class="visual"><svg viewBox='0 0 760 398' role='img' aria-label='同一张 H100，每卡每小时按需价格：最低在售 1.99 美元，Nebius 3.85 美元，Lambda 3.99 美元，CoreWeave 6.16 美元，AWS 6.88 美元，Google Cloud 11.06 美元，Azure 12.29 美元'><text x='24' y='32' font-size='16' font-weight='600' fill='#14213D'>同一张 H100，价格能差 6 倍</text><text x='24' y='54' font-size='12' fill='#5A6275'>每卡每小时按需价格（美元，2026 年 11 月）</text><text x='24' y='93' font-size='13' fill='#14213D'>最低在售报价</text><rect x='220' y='78' width='67.7' height='22' rx='4' fill='#3A7D44'/><text x='295.7' y='94' font-size='13' font-weight='700' fill='#14213D'>US$1.99</text><text x='24' y='131' font-size='13' fill='#14213D'>Nebius</text><rect x='220' y='116' width='130.9' height='22' rx='4' fill='#3A7D44'/><text x='358.9' y='132' font-size='13' font-weight='700' fill='#14213D'>US$3.85</text><text x='24' y='169' font-size='13' fill='#14213D'>Lambda</text><rect x='220' y='154' width='135.7' height='22' rx='4' fill='#3A7D44'/><text x='363.7' y='170' font-size='13' font-weight='700' fill='#14213D'>US$3.99</text><text x='24' y='207' font-size='13' fill='#14213D'>CoreWeave</text><rect x='220' y='192' width='209.4' height='22' rx='4' fill='#3A7D44'/><text x='437.4' y='208' font-size='13' font-weight='700' fill='#14213D'>US$6.16</text><text x='24' y='245' font-size='13' fill='#14213D'>AWS</text><rect x='220' y='230' width='233.9' height='22' rx='4' fill='#E8A317'/><text x='461.9' y='246' font-size='13' font-weight='700' fill='#14213D'>US$6.88</text><text x='24' y='283' font-size='13' fill='#14213D'>Google Cloud</text><rect x='220' y='268' width='376.0' height='22' rx='4' fill='#E8A317'/><text x='604.0' y='284' font-size='13' font-weight='700' fill='#14213D'>US$11.06</text><text x='24' y='321' font-size='13' fill='#14213D'>Azure</text><rect x='220' y='306' width='417.9' height='22' rx='4' fill='#E8A317'/><text x='645.9' y='322' font-size='13' font-weight='700' fill='#14213D'>US$12.29</text><rect x='24' y='348' width='12' height='12' rx='2' fill='#3A7D44'/><text x='42' y='358' font-size='11.5' fill='#14213D'>专业 GPU 云（Neocloud）</text><rect x='300' y='348' width='12' height='12' rx='2' fill='#E8A317'/><text x='318' y='358' font-size='11.5' fill='#14213D'>大型公有云（按 8 卡机型折算）</text><text x='24' y='382' font-size='11' fill='#5A6275'>资料来源：Economize 云 GPU 价格表（2026 年 11 月）；Morph（2026 年 11 月 25 日）</text></svg></div>
+<p>价格差距主要来自三点。第一，平台类型：AWS、Google Cloud、Azure 这类大型公有云通常按 8 卡整机出租，折算到每张卡价格高得多；专门做 GPU 的云厂商（业内叫 Neocloud）按单卡计价，便宜不少。第二，计费方式：按需最灵活也最贵，预留和抢占式（Spot）便宜，但前者要签约，后者随时可能被收回。第三，机房位置：新加坡本地机房的供给比美国紧，价格和库存都要提前问清楚。</p>
+<p>所以比价时，不能只看首页上的“每小时最低价”，要问清楚：是单卡还是整机、是 H100 PCIe 还是 SXM、在哪个国家的机房、有没有现货。</p>
+
+<h2>买卡多久回本？算一笔账</h2>
+<p>按 Morph 汇总的 2026 年 8 月市场价，一张全新 H100 约 3.1 万美元，二手 H100 SXM 在 1.5 万到 2 万美元之间，一台 8 卡 H100 服务器大约 28.5 万美元。</p>
+<p>拿一张 2 万美元的二手卡对比 4 美元的租用中位价：要用满 5,000 个卡时才回本，相当于连续 24 小时不停跑大约 7 个月。这还没算电费、散热、机柜托管和折旧，一张 H100 SXM 的功耗就有 700 瓦。</p>
+<p>反过来算：租一张 H100 连续跑一个月（约 730 小时），按 4 美元计大约 2,920 美元。多数中小企业的实际用量是“集中跑几天，然后闲一阵”，按需租用只为真正用到的小时付钱，比买卡灵活得多。</p>
+<p>再加上新加坡的机房资源本来就紧张。政府在 2026 年 8 月 21 日通过第二轮数据中心申请（DC-CFA2）临时分配了 200 兆瓦新容量，但这些是未来的容量，不是马上可用的机柜。国家 AI 战略的最新更新也直说，算力供应虽然比 2023 年宽松，未来走势仍不确定。对中小企业来说，自己找地方放服务器，难度和成本都不低。</p>
+
+<h2>租之前，先问清楚这五笔隐藏费用</h2>
+<ul>
+  <li><strong>存储费：</strong>模型和数据放在云盘上，按 GB 每月收费，机器关了也照收。</li>
+  <li><strong>流量费：</strong>把结果或数据传出机房（egress）可能另收费。</li>
+  <li><strong>闲置时间：</strong>忘了关机的实例，一个周末就能烧掉几百美元。</li>
+  <li><strong>最小规格：</strong>有些平台只租 8 卡整机，你只要 1 张也得付 8 张的钱。</li>
+  <li><strong>合约锁定：</strong>预留价看着便宜，但 6 个月、12 个月的长约，一旦业务变化就很被动。</li>
+</ul>
+
+<h2>新加坡有哪些支持</h2>
+<p>新加坡的企业算力计划（Enterprise Compute Initiative，ECI）在 2025 年财政预算中拨出最多 1.5 亿新元，由 Digital Industry Singapore 管理，和 AWS、Google Cloud、Microsoft 合作提供云积分、AI 工具和培训。咨询部分政府承担 70%，每家公司最高 10.5 万新元。</p>
+<p>不过门槛不低：公司需在新加坡注册并有实体运营，本地员工至少 10 人，技术团队至少 2 人，并且要有做过定制 AI 方案的经验和可用的数据。很多小微企业暂时够不上，这时按需租用加上清晰的预算控制，是更现实的起点。</p>
+
+<h2>中小企业用算力的五个步骤</h2>
+<div class="visual"><svg viewBox='0 0 760 478' role='img' aria-label='中小企业用算力的五个步骤：先用 API 跑通；算清需要多少卡时；按需租一周做测试；用量稳定后再签预留；设好预算提醒并每月复盘'><defs><marker id='st-arrow' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#5A6275'/></marker></defs><text x='24' y='34' font-size='16' font-weight='600' fill='#14213D'>中小企业用算力：从小到大的五步</text><path d='M380 116 V144' stroke='#5A6275' stroke-width='1.5' fill='none' marker-end='url(#st-arrow)'/><path d='M380 200 V228' stroke='#5A6275' stroke-width='1.5' fill='none' marker-end='url(#st-arrow)'/><path d='M380 284 V312' stroke='#5A6275' stroke-width='1.5' fill='none' marker-end='url(#st-arrow)'/><path d='M380 368 V396' stroke='#5A6275' stroke-width='1.5' fill='none' marker-end='url(#st-arrow)'/><rect x='100' y='60' width='560' height='56' rx='8' fill='#FFFFFF' stroke='#5A6275' stroke-width='1.25'/><text x='116' y='84' font-size='14' font-weight='600' fill='#14213D'>1. 先用 API 跑通业务</text><text x='116' y='102' font-size='11.5' fill='#5A6275'>大多数场景直接调用大模型 API 就够了，先证明这件事值得做。</text><rect x='100' y='144' width='560' height='56' rx='8' fill='#FFFFFF' stroke='#5A6275' stroke-width='1.25'/><text x='116' y='168' font-size='14' font-weight='600' fill='#14213D'>2. 算清要多少卡时</text><text x='116' y='186' font-size='11.5' fill='#5A6275'>数据量、模型大小、每月跑几次，换算成 GPU 小时和预算上限。</text><rect x='100' y='228' width='560' height='56' rx='8' fill='#FFFFFF' stroke='#5A6275' stroke-width='1.25'/><text x='116' y='252' font-size='14' font-weight='600' fill='#14213D'>3. 按需租一周做测试</text><text x='116' y='270' font-size='11.5' fill='#5A6275'>选新加坡机房，按小时计费，记录真实耗时、费用和效果。</text><rect x='100' y='312' width='560' height='56' rx='8' fill='#FFFFFF' stroke='#5A6275' stroke-width='1.25'/><text x='116' y='336' font-size='14' font-weight='600' fill='#14213D'>4. 用量稳定再签预留</text><text x='116' y='354' font-size='11.5' fill='#5A6275'>每月用量可预测时，再谈 1 至 3 个月的预留价，不要一开始锁长约。</text><rect x='100' y='396' width='560' height='56' rx='8' fill='#E8F1E9' stroke='#3A7D44' stroke-width='2'/><text x='116' y='420' font-size='14' font-weight='600' fill='#14213D'>5. 设预算提醒，每月复盘</text><text x='116' y='438' font-size='11.5' fill='#5A6275'>关掉闲置实例，盯住存储和流量费，看看是否该换卡型或换平台。</text></svg></div>
+<p>核心原则只有一条：<strong>先证明业务价值，再扩大算力投入。</strong>先用最便宜、最灵活的方式跑通一件事，拿到真实的耗时和费用数据，再决定要不要签预留、要不要换更大的卡。</p>
+<p>如果你想要新加坡本地机房的 GPU，又不想自己逐家比价、签海外合同，可以看看我们的 <a class="inline" href="/zh/ai-compute/">AI 算力租赁</a> 服务：我们按你的用量推荐卡型和计费方式，帮你对接合适的供应商。</p>
+
+<h2>值得想一想的问题</h2>
+<p>算力在涨价，但对大多数中小企业来说，真正的风险不是买不到卡，而是在还没想清楚用途之前，就为闲置的算力付了钱。</p>
+<p>你的业务里，有没有哪一件事，是 API 已经做不了、真正需要一张自己的 GPU 的？</p>
+
+<p class="small"><em>本文为一般性信息，不构成财务或法律建议。GPU 价格每天变动，计划条款可能调整，签约前请以供应商和政府官网的最新信息为准。</em></p>
+<p class="small"><strong>资料来源：</strong>
+<a href="https://www.morphllm.com/nvidia-h100">Morph，NVIDIA H100 价格与规格（2026 年 11 月）</a> ·
+<a href="https://data.ornn.com/">Ornn 算力价格指数（2026 年 11 月 27 日）</a> ·
+<a href="https://shattered.io/nvidia-older-gpu-rental-prices-h100-3-11-hour-stock-falls-14-percent/">Silicon Data H100 租价指数相关报道</a> ·
+<a href="https://www.spheron.network/blog/runpod-b200-pricing-2026-why-rates-rose-31-this-year/">Runpod 2026 秋季算力报告（Spheron 引述）</a> ·
+<a href="https://www.economize.cloud/resources/gpu/pricing/">Economize 云 GPU 价格表</a> ·
+<a href="https://www.disg.gov.sg/enterprise-compute-initiative/">DISG，企业算力计划（ECI）</a> ·
+<a href="https://www.edb.gov.sg/en/about-edb/media-releases-publications/four-data-centre-proposals-selected-as-part-of-second-data-centre.html">EDB 与 IMDA，DC-CFA2 结果，2026 年 8 月 21 日</a> ·
+<a href="https://mddi.gov.sg/newsroom/update-to-singapore-s-national-ai-strategy--refreshed-priorities-to-harness-ai-for-the-public-good-factsheet">数码发展及新闻部，国家 AI 战略更新，2026 年 5 月 20 日</a></p>
+
+</div></section>
+
+<section><div class="wrap"><div class="closing">
+  <h2>您最想先交出哪一项流程？</h2>
+  <div class="btn-row"><a class="btn" href="/zh/contact/">预约免费 30 分钟评估</a><a class="btn ghost" href="mailto:sales@inspirentech.co?subject=Free%2030-minute%20process%20review">发送邮件</a></div>
+</div></div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div>Inspiren AI 中小企业版，由 Inspiren Technology Pte Ltd 提供</div>
+  <ul>
+    <li><a href="/zh/ai-compute/">AI 算力租赁</a></li>
+    <li><a href="/zh/construction-facilities/">建筑与设施</a></li>
+    <li><a href="/zh/clinics/">全科诊所与医院</a></li>
+    <li><a href="/zh/professional-services/">专业服务</a></li>
+    <li><a href="/zh/retail-fnb-trading/">零售、餐饮与贸易</a></li>
+    <li><a href="/zh/setting-up-in-singapore/">在新加坡落户</a></li>
+    <li><a href="/zh/how-it-works/">服务流程</a></li>
+    <li><a href="/zh/insights/">洞察</a></li>
+    <li><a href="/zh/about/">关于我们</a></li>
+    <li><a href="/zh/privacy/">隐私声明</a></li>
+  </ul>
+  <div>想为员工安排 AI 培训吗？ <a href="https://ai.inspirentech.co">ai.inspirentech.co</a></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn" href="/zh/contact/">预约评估</a><a class="btn ghost" href="mailto:sales@inspirentech.co?subject=Free%2030-minute%20process%20review">发送邮件</a></div>
+<script src="/script.js"></script>
+</body>
+</html>
