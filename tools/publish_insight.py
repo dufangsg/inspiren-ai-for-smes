@@ -11,8 +11,14 @@ Usage:
 The spec is a Python file defining:
   SLUG     url slug (same for both languages)
   DATE     ISO date, e.g. "2026-12-21"
-  EN, ZH   dicts with: title, lede, meta, desc, card_summary, body (HTML), closing_q
+  EN, ZH   dicts with: title, lede, meta, desc, card_summary, body (HTML), closing_q,
+           and seo_title (the <title> tag: <= 60 characters, starts with the search phrase)
+  KEYWORD  optional: the English search phrase the article targets; it must appear in
+           EN seo_title and in the EN title or lede
 Bodies may contain visuals already rendered with tools/visuals.py.
+
+SEO handled here: seo_title, description length check, hreflang (en / zh-CN / x-default),
+Open Graph tags and Article + BreadcrumbList structured data, rebuilt on every page.
 """
 import argparse, html, importlib.util, os, re, sys
 
@@ -52,13 +58,58 @@ def sub1(pattern, repl, text, label):
     return new
 
 
-def build_page(lang, slug, d):
+def seo_block(lang, slug, d, date):
+    url = BASE + prefix(lang) + slug + "/"
+    en_url, zh_url = BASE + "/insights/" + slug + "/", BASE + "/zh/insights/" + slug + "/"
+    import json
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": d["title"], "description": d["desc"],
+           "datePublished": date, "dateModified": date, "inLanguage": "en" if lang == "en" else "zh-CN",
+           "mainEntityOfPage": url,
+           "author": {"@type": "Organization", "name": "Inspiren AI for SMEs", "url": BASE + "/"},
+           "publisher": {"@type": "Organization", "name": "Inspiren Technology Pte Ltd", "url": BASE + "/"}}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home" if lang == "en" else "首页", "item": BASE + ("/" if lang == "en" else "/zh/")},
+        {"@type": "ListItem", "position": 2, "name": "Insights" if lang == "en" else "洞察", "item": BASE + prefix(lang)},
+        {"@type": "ListItem", "position": 3, "name": d["title"], "item": url}]}
+    return (f'<link rel="alternate" hreflang="en" href="{en_url}" data-insight>\n'
+            f'<link rel="alternate" hreflang="zh-CN" href="{zh_url}" data-insight>\n'
+            f'<link rel="alternate" hreflang="x-default" href="{en_url}" data-insight>\n'
+            f'<meta property="og:type" content="article" data-insight>\n'
+            f'<meta property="og:title" content="{E(d["seo_title"])}" data-insight>\n'
+            f'<meta property="og:description" content="{E(d["desc"])}" data-insight>\n'
+            f'<meta property="og:url" content="{url}" data-insight>\n'
+            f'<script type="application/ld+json" data-insight>{json.dumps(art, ensure_ascii=False)}</script>\n'
+            f'<script type="application/ld+json" data-insight>{json.dumps(crumbs, ensure_ascii=False)}</script>\n')
+
+
+def check_seo(lang, d, keyword):
+    probs = []
+    if not d.get("seo_title"):
+        probs.append("seo_title missing")
+    elif len(d["seo_title"]) > 60:
+        probs.append(f"seo_title is {len(d['seo_title'])} chars (max 60)")
+    lo, hi = (120, 160) if lang == "en" else (40, 90)
+    if not lo <= len(d["desc"]) <= hi:
+        probs.append(f"desc is {len(d['desc'])} chars (want {lo}-{hi})")
+    if lang == "en" and keyword:
+        k = keyword.lower()
+        if k not in d.get("seo_title", "").lower():
+            probs.append(f"KEYWORD '{keyword}' not in seo_title")
+        if k not in (d["title"] + " " + d["lede"]).lower():
+            probs.append(f"KEYWORD '{keyword}' not in title or lede")
+    if probs:
+        raise SystemExit(f"[{lang}] SEO check failed: " + "; ".join(probs))
+
+
+def build_page(lang, slug, d, date):
     tslug = newest_slug(lang)
     t = open(os.path.join(ROOT, prefix(lang).strip("/"), tslug, "index.html"), encoding="utf-8").read()
     other = "zh" if lang == "en" else "en"
     url = BASE + prefix(lang) + slug + "/"
     suffix = " — Inspiren AI for SMEs" if lang == "en" else " — Inspiren AI 中小企业版"
-    t = sub1(r"<title>.*?</title>", f"<title>{E(d['title'])}{suffix}</title>", t, "title")
+    t = sub1(r"<title>.*?</title>", f"<title>{E(d.get('seo_title') or d['title'] + suffix)}</title>", t, "title")
+    t = re.sub(r'[^\n]*data-insight[^\n]*\n', '', t)
+    t = sub1(r"</head>", seo_block(lang, slug, d, date) + "</head>", t, "head end")
     t = sub1(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{E(d["desc"])}">', t, "description")
     t = sub1(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', t, "canonical")
     t = sub1(r'<a class="lang" href="[^"]*"', f'<a class="lang" href="{prefix(other)}{slug}/"', t, "lang link")
@@ -90,7 +141,8 @@ def main():
         out = os.path.join(ROOT, prefix(lang).strip("/"), s.SLUG, "index.html")
         if os.path.exists(out) and not a.dry_run and os.environ.get("OVERWRITE") != "1":
             raise SystemExit(f"{out} exists; set OVERWRITE=1 to rebuild it")
-        writes[out] = build_page(lang, s.SLUG, d)
+        check_seo(lang, d, getattr(s, "KEYWORD", ""))
+        writes[out] = build_page(lang, s.SLUG, d, s.DATE)
         hub = open(hub_path(lang), encoding="utf-8").read()
         if f'href="{prefix(lang)}{s.SLUG}/"' not in hub:
             i = hub.index('<a class="card article-card"')
