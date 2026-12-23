@@ -57,7 +57,7 @@ C_ZH = V.compare(
 
 EN = {
     "title": "GST InvoiceNow is coming for every SME. Treat it as more than a tax chore.",
-    "seo_title": "GST InvoiceNow: What Singapore SMEs Must Do and When",
+    "seo_title": "GST InvoiceNow Requirement: What SMEs Must Do and When",
     "lede": "GST InvoiceNow will cover every GST-registered business in Singapore by April 2031, and IRAS has already told existing registrants their dates. Here is who goes when, what data you send, what is free, and why the smart move is to fix your invoice data now.",
     "meta": "23 December 2026 · 6-minute read",
     "desc": "GST InvoiceNow dates for Singapore SMEs: who must send invoice data to IRAS from 2028 to 2031, what is covered, the free solutions and the S$1,000 grant.",
