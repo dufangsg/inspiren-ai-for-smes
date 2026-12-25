@@ -77,7 +77,7 @@ EN = {
 
 <h2>What to do in the next ten days</h2>
 <p>Very little, and that is the point. Paying in December for a licence you will use next year doesn't necessarily make it this year's expense; under normal accrual accounting it belongs to the year you use it. Your accountant will tell you the same.</p>
-<p>The useful work is on paper. List every AI-related cost your company paid in 2026, from subscriptions and pilot projects to consultants and training. Pull the invoices. Mark which ones were grant-funded. Write two lines on what each tool is used for. That file is what your tax agent needs for YA 2027, and it is also an honest picture of whether the money did anything.</p>
+<p>The useful work is on paper. List every AI-related cost your company paid in 2026, from subscriptions and pilot projects to consultants and training. Pull the invoices. Mark which ones were grant-funded (our <a href="/insights/ai-grant-singapore/">AI grant Singapore guide</a> lists the schemes that might have paid for them). Write two lines on what each tool is used for. That file is what your tax agent needs for YA 2027, and it is also an honest picture of whether the money did anything.</p>
 <p>Then plan 2027 properly. YA 2028 gives you a second S$50,000 window. Spend it on one process that costs you real hours, and measure it. The MOM survey earlier this year found that implementation cost and lack of in-house expertise were the two biggest barriers for SMEs. The deduction helps with the first. It does nothing for the second.</p>
 <p>If you want help with that second part, our consultation and private deployment work is the kind of AI business service the scheme was written for, and we itemise our invoices so your accountant can check the claim. <a class="inline" href="/contact/">Book a free 30-minute review</a> or see our <a class="inline" href="/ai-compute/">AI compute and deployment</a> page.</p>
 
@@ -122,7 +122,7 @@ ZH = {
 
 <h2>这十天该做什么</h2>
 <p>不多，而且这正是重点。12 月提前付明年的软件年费，不一定就算今年的支出；按权责发生制，它属于实际使用的那一年。你的会计师大概也会这么说。</p>
-<p>真正有用的功夫在纸面上。把公司 2026 年所有和 AI 有关的支出列一张表：订阅、试点项目、外包咨询、培训，一项项把发票找出来，标出哪些拿过津贴，再给每个工具写两句话说明用在哪里。这份清单就是税务代理做 2027 评税年度申报要的材料，也能让你看清楚这些钱到底有没有花出效果。</p>
+<p>真正有用的功夫在纸面上。把公司 2026 年所有和 AI 有关的支出列一张表：订阅、试点项目、外包咨询、培训，一项项把发票找出来，标出哪些拿过津贴（有哪些<a href="/zh/insights/ai-grant-singapore/">新加坡 AI 津贴</a>可以看这篇），再给每个工具写两句话说明用在哪里。这份清单就是税务代理做 2027 评税年度申报要的材料，也能让你看清楚这些钱到底有没有花出效果。</p>
 <p>然后认真规划 2027 年。2028 评税年度还有一次 5 万新元的额度。把它花在一个真正耗人工的流程上，花之前定好怎么衡量。人力部今年的调查显示，中小企业用 AI 最大的两个障碍是实施成本和缺乏内部人才。扣税能缓解第一个，对第二个没什么帮助。</p>
 <p>第二件事如果需要帮手，我们的咨询和私有化部署服务正是这项计划所说的"AI 商业服务"，发票分项列明，方便你的会计师核对。<a class="inline" href="/zh/contact/">预约免费 30 分钟评估</a>，或看看我们的 <a class="inline" href="/zh/ai-compute/">AI 算力与部署</a> 页面。</p>
 
